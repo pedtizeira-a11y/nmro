@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+:root {
+  --pink: #f05b91;
+  --deep-pink: #d93678;
+  --text: #4c2638;
+  --cream: #fff9fb;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 28px 16px;
+  display: grid;
+  place-items: center;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at 15% 15%, #ffe0ec 0, transparent 30%),
+    radial-gradient(circle at 90% 85%, #ffd8e8 0, transparent 28%),
+    linear-gradient(135deg, #fff7fa, #ffeaf2);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+}
+
+.card {
+  width: min(100%, 470px);
+  position: relative;
+  padding: 30px 24px 34px;
+  border: 1px solid rgba(255,255,255,.9);
+  border-radius: 30px;
+  background: rgba(255,255,255,.88);
+  box-shadow: 0 22px 70px rgba(160, 57, 99, .16);
+  text-align: center;
+  z-index: 1;
+  animation: appear .7s ease both;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(16px) scale(.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.sparkles { color: #eaa0bd; letter-spacing: 18px; font-size: 23px; }
+.eyebrow { margin: 10px 0 16px; color: #a65a79; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; }
+
+.my-photo {
+  width: 148px;
+  height: 148px;
+  object-fit: cover;
+  object-position: center 30%;
+  border-radius: 50%;
+  border: 5px solid white;
+  box-shadow: 0 7px 24px rgba(180, 67, 112, .22);
+}
+
+h1 {
+  margin: 22px 0 9px;
+  font: 700 clamp(27px, 7vw, 36px)/1.15 'Playfair Display', serif;
+  color: #b82e68;
+}
+.subtitle { max-width: 330px; margin: 0 auto 25px; color: #876477; line-height: 1.6; font-size: 14px; }
+
+.buttons { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+button {
+  border: 0;
+  border-radius: 999px;
+  padding: 14px 27px;
+  font: 700 15px 'DM Sans', sans-serif;
+  cursor: pointer;
+  transition: transform .2s, box-shadow .2s, background .2s;
+}
+button:active { transform: scale(.96); }
+.yes-button { color: white; background: linear-gradient(135deg, #f36a9d, #d93678); box-shadow: 0 8px 20px #ed8bb1aa; }
+.yes-button:hover { transform: translateY(-2px); box-shadow: 0 11px 25px #ed8bb1cc; }
+.no-button { color: #a34d70; background: #ffedf4; }
+.no-button:hover { background: #ffe0ec; }
+
+.answer { margin-top: 26px; animation: appear .5s ease both; }
+.answer h2 { color: #c43170; font: 700 27px 'Playfair Display', serif; margin: 10px 0; }
+.answer p { color: #80556b; line-height: 1.5; }
+.tiny { font-size: 13px; }
+
+.no-answer img {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  object-position: center 35%;
+  border-radius: 18px;
+  border: 4px solid white;
+  box-shadow: 0 8px 24px #5b244022;
+}
+.try-again { margin-top: 10px; color: white; background: #d93678; }
+
+.flower {
+  width: 150px; height: 170px; position: relative; margin: 12px auto 0;
+}
+.petal {
+  position: absolute; left: 58px; top: 18px;
+  width: 35px; height: 62px; border-radius: 60% 60% 45% 45%;
+  transform-origin: 17px 58px;
+  background: linear-gradient(160deg, #ffb4d0, #ed5792);
+  box-shadow: inset 2px 2px 5px #ffffff88;
+}
+.p1 { transform: rotate(0deg) translateY(-14px); }
+.p2 { transform: rotate(60deg) translateY(-14px); }
+.p3 { transform: rotate(120deg) translateY(-14px); }
+.p4 { transform: rotate(180deg) translateY(-14px); }
+.p5 { transform: rotate(240deg) translateY(-14px); }
+.p6 { transform: rotate(300deg) translateY(-14px); }
+.flower-center { position: absolute; left: 66px; top: 64px; width: 24px; height: 24px; border-radius: 50%; background: #ffd66e; z-index: 2; }
+.stem { position: absolute; left: 73px; top: 88px; width: 5px; height: 75px; border-radius: 5px; background: #5baf78; transform: rotate(4deg); }
+.leaf { position: absolute; top: 117px; width: 30px; height: 15px; background: #72c58a; border-radius: 100% 0 100% 0; }
+.leaf-left { left: 47px; transform: rotate(18deg); }
+.leaf-right { left: 78px; top: 133px; transform: rotate(195deg); }
+
+.flower-rain { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 5; }
+.falling-flower { position: absolute; top: -45px; animation: fall linear forwards; opacity: .95; }
+@keyframes fall {
+  to { transform: translateY(110vh) rotate(540deg); opacity: .15; }
+}
+
+[hidden] { display: none !important; }
+@media (max-width: 390px) {
+  .card { padding: 25px 17px 29px; }
+  .my-photo { width: 130px; height: 130px; }
+}
