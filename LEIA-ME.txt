@@ -1,0 +1,14 @@
+SITE DO PEDIDO 💗
+
+1. Extraia o ZIP.
+2. Abra a pasta e coloque um arquivo de áudio chamado "reflections.mp3" dentro de "assets".
+   Use uma cópia que você tenha direito de utilizar.
+3. Abra o arquivo index.html no navegador para testar.
+4. Para publicar e gerar um link, envie a pasta para um serviço de hospedagem estática, como GitHub Pages ou Netlify.
+
+Arquivos:
+- index.html: estrutura da página
+- style.css: visual e animações
+- script.js: ações dos botões, chuva de flores e música
+- assets/minha-foto.webp: foto que aparece antes do pedido
+- assets/resposta-nao.webp: foto que aparece ao clicar em "Não"

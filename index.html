@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f5">
+  <title>Uma pergunta especial 💗</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <div class="sparkles" aria-hidden="true">✦ ✧ ✦</div>
+
+    <p class="eyebrow">Tenho uma pergunta pra você...</p>
+    <img class="my-photo" src="assets/minha-foto.webp" alt="Minha foto" />
+
+    <h1>Quer namorar comigo? 💗</h1>
+    <p class="subtitle">Prometo fazer você sorrir e colecionar momentos lindos comigo.</p>
+
+    <div class="buttons" id="buttons">
+      <button class="yes-button" id="yesButton">SIM! 💖</button>
+      <button class="no-button" id="noButton">Não 🙈</button>
+    </div>
+
+    <section class="answer yes-answer" id="yesAnswer" hidden>
+      <div class="flower" aria-label="Uma flor bonita">
+        <span class="petal p1"></span><span class="petal p2"></span>
+        <span class="petal p3"></span><span class="petal p4"></span>
+        <span class="petal p5"></span><span class="petal p6"></span>
+        <span class="flower-center"></span>
+        <span class="stem"></span><span class="leaf leaf-left"></span><span class="leaf leaf-right"></span>
+      </div>
+      <h2>EU SABIA! 🥹💗</h2>
+      <p>Você acabou de deixar meu dia muito mais feliz!</p>
+      <p class="tiny">Agora é oficial: nós dois. ✨</p>
+    </section>
+
+    <section class="answer no-answer" id="noAnswer" hidden>
+      <img src="assets/resposta-nao.webp" alt="Foto engraçada da resposta não">
+      <h2>Quer não, é? 😢</h2>
+      <p>Olha a concorrência que você está me arrumando KKKKK</p>
+      <button class="try-again" id="tryAgain">Voltar e pensar melhor 💗</button>
+    </section>
+  </main>
+
+  <div class="flower-rain" id="flowerRain" aria-hidden="true"></div>
+
+  <!-- Coloque seu arquivo de áudio com o nome reflections.mp3 na pasta assets.
+       Use somente um arquivo que você tenha direito de utilizar. -->
+  <audio id="song" src="assets/reflections.mp3" preload="none"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
